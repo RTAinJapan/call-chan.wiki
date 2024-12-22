@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | DISCORD_USERNAME | O | Webhook投稿時のユーザ名。指定しなくてもよいです。 |
 | DISCORD_WEBHOOK  | M | Discord WebhookのURL |
-| DISCORD_MENTION  | O | メンション時の頭に付与するメッセージ。 |
+| DISCORD_MENTION  | O | メンション時の頭に付与するメッセージ。<br>ロールを指定したい時は<@&123455678>のような形式。 |
 
 - 手っ取り早く起動したい場合はdocker-compose.ymlに以下を追記していい感じに書き換えてください。
 

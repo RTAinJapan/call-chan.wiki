@@ -1,3 +1,12 @@
+# 画面のイメージ
+## 起動時
+![image](https://github.com/user-attachments/assets/97a2329c-f413-4266-af3e-279b6823ee00)
+
+## 呼び出し時
+
+![image](https://github.com/user-attachments/assets/8ab1dceb-44e0-4f24-afbf-1963f5a99f78)
+
+
 # 環境変数について
 
 | 環境変数 | M/O | 説明 |

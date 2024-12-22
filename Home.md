@@ -25,8 +25,8 @@
 ```
 
 - DISCORD_USERNAMEを指定した場合
-![image](https://github.com/user-attachments/assets/6a59fca2-5efb-439d-b36a-8f135238d935)
+  - ![image](https://github.com/user-attachments/assets/6a59fca2-5efb-439d-b36a-8f135238d935)
 
 - DISCORD_USERNAMEを指定しない場合
   - Webhook作成時の「お名前」準拠になります。
-![image](https://github.com/user-attachments/assets/c3a4ad77-7a5e-4f2b-bef2-ae673ed5e111)
+  - ![image](https://github.com/user-attachments/assets/c3a4ad77-7a5e-4f2b-bef2-ae673ed5e111)
